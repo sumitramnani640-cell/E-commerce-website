@@ -4,8 +4,8 @@
   "description": "Admin Panel for Savers Grocery",
   "main": "src/app.js",
   "scripts": {
-    "start": "node start.js",
-    "dev": "nodemon start.js",
+    "start": "node init && node start.js",
+    "dev": "node init && nodemon start.js",
     "app": "node src/app.js",
     "seed": "node src/seeders/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
